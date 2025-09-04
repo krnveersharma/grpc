@@ -1,0 +1,18 @@
+
+syntax = "proto3";
+
+package statuscheck;
+
+option go_package = "./";
+
+message statusresponse{
+	string health=1;
+}
+
+message Empty {}
+
+
+service CheckHealth{
+	rpc HealthCheck(Empty) returns (statusresponse);
+}
+

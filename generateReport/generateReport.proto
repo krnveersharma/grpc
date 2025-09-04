@@ -1,0 +1,19 @@
+
+syntax = "proto3";
+
+package generatereport;
+
+option go_package = "./generateReport";
+
+message reportrequest{
+	string UserId=1;
+}
+
+message reportresponse{
+	string ReportId=1;
+}
+
+service Reporter{
+	rpc Report(reportrequest) returns (reportresponse);
+}
+
